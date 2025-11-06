@@ -1,0 +1,18 @@
+.home h2{
+    font-weight: bold;
+    color: darkslateblue;
+}
+
+.home{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.home img{
+    width: 1000px;
+    height: 500px;
+    padding: 25px;
+}
